@@ -2,11 +2,10 @@
   margin: 0%;
 }
 body{
-
-  overflow: hidden;
+  overflow-x: hidden;
 }
 .bg-image {
-    background-image: url("assets/images/banner.jpg");
+    background-image: url("../image/home.jpg");
 
   background-size: cover;
   height: 630px;
@@ -173,7 +172,7 @@ padding-left:50px;
   height: 500px;
 }
 .know {
-  background-image: url("assets/image/image1.jpg");
+  background-image: url("../image/image1.jpg");
   width: 1370px;
   height: 500px;
   text-align:center;
@@ -225,7 +224,7 @@ padding-left:50px;
 .box8{
 }
 .the{
-  background-image: url("assets/image/image2.png");
+  background-image: url("../image/image2.png");
   width:1360px;
   height:500px;
   text-align:center;
