@@ -3,302 +3,556 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Promyc is a next-generation mycoprotein ingredient enabling delicious, sustainable food without compromise."
+    />
+    <meta name="theme-color" content="#173f35" />
     <title>Promyc — The Future of Food</title>
-    <link rel="stylesheet" href="assets/css/style.css" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
   </head>
   <body>
-    <!-- nav-body -->
-<section class="bg-image">
-      <header>
-        <nav>
-          <div class="container">
-            <img
-              class="png"
-              src="assets/image/logo.png"
-              height="50px"
-              width="65px">
-            <div class="nav">
-              <ul>
-                <il>fungi</il>
-                <il>promyc <sup>®</sup></il>
-                <il>techmyc</il>
-                <il>myco talks</il>
-                <il> about us</il>
-                <il>contact</il>
-              </ul>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header" id="site-header">
+      <div class="nav-shell">
+        <a class="brand" href="#home" aria-label="Promyc home">
+          <img
+            src="assets/image/logo.png"
+            alt="Promyc logo"
+            width="103"
+            height="76"
+          />
+          <span>PROMYC<sup>®</sup></span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+          aria-label="Open navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav-menu" id="primary-navigation" aria-label="Primary navigation">
+          <a href="#about">About</a>
+          <a href="#nutrition">Nutrition</a>
+          <a href="#applications">Applications</a>
+          <a href="#products">Products</a>
+          <a class="nav-cta" href="#contact">
+            Work with us
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M4 10h12M11 5l5 5-5 5" />
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <div class="hero-copy reveal">
+            <p class="eyebrow eyebrow-light">
+              <span class="eyebrow-dot"></span>
+              Next-generation mycoprotein
+            </p>
+            <h1 id="hero-title">
+              A better ingredient.<br />
+              <span>A better future.</span>
+            </h1>
+            <p class="hero-lead">
+              Promyc is a versatile, vegan mycoprotein ingredient created through
+              biotechnology—helping food producers make more delicious food with
+              less environmental impact.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#applications">
+                Explore applications
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M4 10h12M11 5l5 5-5 5" />
+                </svg>
+              </a>
+              <a class="button button-ghost" href="#about">Discover Promyc</a>
             </div>
           </div>
-        </nav>
-        <div class="levelone">
-          <h2 class="boring">Quite A Boring Ingredient</h2>
-          <p class="level">Promyc—the next level mycoprotein ingredient.</p>
-        </div>
-      </header>
-    </section>  
 
-      <section>
-        <div class="homeabout">
-          <h1 class="h1">Promyc <sup>®</sup> as an Industrial Ingredient</h1>
-          <p class="p2">
-            Promyc<sup>® </sup>is a vegan mycoprotein ingredient produced
-            through biotechnology with the fermentation process as a core. Our
-            production process allows us to be a lot more efficient than
-            traditional farming in terms of time, cost and feedstock, with much
-            less environmental impact. It also enables the decentralization of
-            food production, making it possible to produce Promyc® wherever
-            neede
-          </p>
+          <div class="hero-stats reveal" aria-label="Promyc highlights">
+            <div class="hero-stat">
+              <strong><3%</strong>
+              <span>Low in fat</span>
+            </div>
+            <div class="hero-stat">
+              <strong>3%+</strong>
+              <span>Dietary fiber</span>
+            </div>
+            <div class="hero-stat">
+              <strong>24h</strong>
+              <span>Production cycle</span>
+            </div>
+          </div>
         </div>
-
+        <a class="scroll-cue" href="#about" aria-label="Scroll to learn more">
+          <span>Scroll to discover</span>
+          <i aria-hidden="true"></i>
+        </a>
       </section>
-      <!-- about -->
-      <section>
 
-        <div class="egg">
-          <img src="assets/image/egg.jpg"
-            height="500px"
-            width="670px">
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div class="about-visual reveal">
+            <div class="image-frame image-frame-tall">
+              <img
+                src="assets/image/egg.jpg"
+                alt="Promyc mycoprotein ingredient"
+                width="4096"
+                height="3070"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="floating-badge" aria-hidden="true">
+              <span class="badge-icon">P</span>
+              <span><strong>100%</strong> plant-based</span>
+            </div>
+          </div>
 
-          <div class="p3">
-            <h1 class="h2">Promyc 1.0</h1>
-            <p class="p4">
-              Promyc® is in fact quite a boring ingredient – neutral colo,
-              taste, and smell. But boring doesn’t necessarily mean a bad thing.
-              Besides being neutral in colour, taste, and smell, Promyc is a
-              sustainable mycoprotein ingredient that can be used to produce
-              vegan food products and that brings a great source of fibre and
-              protein, nutrition, and healthy vitamins while offering a great
-              texture.
+          <div class="about-copy reveal">
+            <p class="eyebrow">The ingredient behind possibility</p>
+            <h2 id="about-title">Quite a boring ingredient.<br />That changes everything.</h2>
+            <p class="lead">
+              Neutral in color, taste, and smell, Promyc works quietly behind the
+              scenes—giving food creators the freedom to develop familiar foods with
+              an entirely new footprint.
+            </p>
+            <p>
+              Produced through fermentation, our ingredient is rich in protein and
+              fiber with naturally low fat and no sugar. It supports efficient,
+              decentralized production wherever food is made.
+            </p>
+            <ul class="check-list" aria-label="Promyc benefits">
+              <li>
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-8" /></svg>
+                Neutral taste and aroma
+              </li>
+              <li>
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-8" /></svg>
+                High nutritional value
+              </li>
+              <li>
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-8" /></svg>
+                Flexible production footprint
+              </li>
+            </ul>
+            <a class="text-link" href="#nutrition">
+              See the nutritional profile
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" /></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section nutrition" id="nutrition" aria-labelledby="nutrition-title">
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <p class="eyebrow">Nutrition without compromise</p>
+            <h2 id="nutrition-title">Built to fit a better plate</h2>
+            <p>
+              A complete ingredient profile designed for modern food systems and
+              everyday nutritional needs.
             </p>
           </div>
-        </div>
 
+          <div class="nutrition-grid">
+            <article class="nutrition-card reveal">
+              <div class="icon-box icon-mint">
+                <img src="assets/image/water.png" alt="" width="64" height="64" loading="lazy" />
+              </div>
+              <strong class="metric">3%</strong>
+              <h3>Low in fat</h3>
+              <p>Less than 3% fat, making it an adaptable choice for everyday recipes.</p>
+              <div class="metric-bar"><span style="--value: 30%"></span></div>
+            </article>
+            <article class="nutrition-card reveal">
+              <div class="icon-box icon-peach">
+                <img src="assets/image/gird.png" alt="" width="64" height="64" loading="lazy" />
+              </div>
+              <strong class="metric">3%+</strong>
+              <h3>Source of fiber</h3>
+              <p>More than 3% dietary fiber to complement a balanced, modern diet.</p>
+              <div class="metric-bar"><span style="--value: 68%"></span></div>
+            </article>
+            <article class="nutrition-card reveal">
+              <div class="icon-box icon-blue">
+                <img src="assets/image/dna.png" alt="" width="64" height="64" loading="lazy" />
+              </div>
+              <strong class="metric">Rich</strong>
+              <h3>Source of protein</h3>
+              <p>A valuable plant protein source for food that needs to deliver.</p>
+              <div class="metric-bar"><span style="--value: 82%"></span></div>
+            </article>
+            <article class="nutrition-card reveal">
+              <div class="icon-box icon-yellow">
+                <img src="assets/image/sun.png" alt="" width="64" height="64" loading="lazy" />
+              </div>
+              <strong class="metric">0.5%</strong>
+              <h3>Sugar-free</h3>
+              <p>Less than 0.5% sugar, with a clean nutritional profile.</p>
+              <div class="metric-bar"><span style="--value: 18%"></span></div>
+            </article>
+          </div>
+        </div>
       </section>
-      <!-- articla -->
-      <section>
-        <div class="high">
-          <h1 class="h3">High Nutritional value</h1>
-          <p class="p5">
-            “No compromises” means a tasty experience without hurting you, the
-            environment, or anything else really. Great meals come with proper
-            balanced nutrition, which helps you get full of energy.
-          </p>
-          <div class="box1">
 
-            <div class="box2">
-              <img src="assets/image/water.png" width="50" height="50">
-              <h1>low-fat</h1>less than 3 % 
-            </div>
-
-              <div class="box2">
-                <img src="assets/image/gird.png" width="50"height="50">
-              <h1> source of fiber</h1> more than 3%
-            </div>
-
-              <div class="box2">
-                 <img src="assets/image/dna.png" width="50"height="50">
-              <h1> source of protein</h1> contain
-            </div>
-
-              <div class="box2">
-                 <img src="assets/image/sun.png" width="50" height="50">
-              <h1> sugar-free</h1> less than 0.5%
-            </div>
+      <section class="impact" aria-labelledby="impact-title">
+        <div class="impact-media" aria-hidden="true"></div>
+        <div class="impact-shade" aria-hidden="true"></div>
+        <div class="container impact-inner">
+          <div class="impact-copy reveal">
+            <p class="eyebrow eyebrow-light">Scale with purpose</p>
+            <h2 id="impact-title">Produce high-quality protein. Anywhere.</h2>
+            <p>
+              Promyc makes efficient, local production possible. The result is less
+              pressure on land and water—and more resilient food supply chains.
+            </p>
+          </div>
+          <div class="impact-cards">
+            <article class="impact-card reveal">
+              <img src="assets/image/step.png" alt="" width="64" height="64" loading="lazy" />
+              <div>
+                <h3>Scale capacity</h3>
+                <p>A fast 24-hour production cycle supports consistent output.</p>
+              </div>
+            </article>
+            <article class="impact-card reveal">
+              <img src="assets/image/location.png" alt="" width="64" height="64" loading="lazy" />
+              <div>
+                <h3>Local production</h3>
+                <p>Simple setups make decentralized manufacturing practical.</p>
+              </div>
+            </article>
+            <article class="impact-card reveal">
+              <img src="assets/image/rupees.png" alt="" width="56" height="36" loading="lazy" />
+              <div>
+                <h3>Cost-efficient</h3>
+                <p>An economical choice across sourcing, logistics, and production.</p>
+              </div>
+            </article>
           </div>
         </div>
-
-      </section> 
-      <!-- section1 -->
-      <section>
-        <div id="demo">
-        <div class="food" > 
-          <h1 class="h4"> what can you make with promyco<sup>®</sup>? </h1>
-          <p class="p7">Thanks to the features that Promyc® entails, it resultsin a versatile ingredient It can be used in 
-            various kinds of food applicatiwith different tastes and flavours to meet growing consumer demand 
-             for alternative vegan protein sources.</p>
-            </div> 
-
-             <div class="p6">
-            <img src="assets/image/food.jpg" height="400px" width="700px"> </div>
-        </div>
-
       </section>
-      <!-- section2 -->
-      <section class="know">
-          <h1 class="h5">The Advantages of Working with Promyc <sup>®</sup> </h1>
-           <P class="p7">Produce high-quality protein anytime, anywhere.</p>
-           <div class="box4">
 
-            <div class="box3"> 
-              <img src="assets/image/step.png" width="50"height="50"><h1>Scale Capacity</h1>
-            <p>24h production cycle, growing protein at extreme speed</p>
+      <section class="section applications" id="applications" aria-labelledby="applications-title">
+        <div class="container applications-grid">
+          <div class="applications-copy reveal">
+            <p class="eyebrow">One ingredient, many possibilities</p>
+            <h2 id="applications-title">What can you make with Promyc?</h2>
+            <p class="lead">
+              Versatile by design, Promyc works across a wide range of applications,
+              different tastes, and formats—meeting the growing demand for
+              alternative protein.
+            </p>
+            <div class="tag-list" aria-label="Application categories">
+              <span>Plant-based meals</span>
+              <span>Snacks</span>
+              <span>Meat alternatives</span>
+              <span>Ready-to-cook</span>
+              <span>Foodservice</span>
+            </div>
+            <a class="button button-dark" href="#products">
+              View product concepts
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" /></svg>
+            </a>
           </div>
-
-          <div class="box3">
-            <img src="assets/image/location.png"width="50"height="50" ><h1>Local Production</h1>
-           <P>Complete, simple production setup design for any manufacturers</P>
+          <div class="applications-visual reveal">
+            <div class="image-frame">
+              <img
+                src="assets/image/food.jpg"
+                alt="Promyc used in a variety of prepared foods"
+                width="946"
+                height="476"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="visual-note">
+              <span class="note-number">01</span>
+              <span><strong>Designed for creators</strong>Simple to integrate, easy to scale.</span>
+            </div>
           </div>
-
-           <div class="box3">
-            <img src="assets/image/rupees.png"width="50"height="50" ><h1>Cost-efficient</h1>
-             <p>Source, cost, logistics... Economic choice in every way</p> 
-            </div>
-
-            </div>
-
-   <div class="box5">
-            <div class="box3">
-              <img src="assets/image/leaf.png"width="50"height="50">
-              <h1>Vegan</h1>
-              <p>Safe, nutritious, tasty, and certified</p>
-            </div>
-
-           <div class="box3">
-            <img src="assets/image/go.png"width="50"height="50"><h1>Sustainable</h1>
-           <p>Significantly reduces land and water use compared with traditional protein sources</p>
-          </div>
-
-            <div class="box3">
-              <img src="assets/image/hand.png" width="50"height="50"><h1>Resource-efficient</h1>
-             <p>Unique upcycle technology allows you to find the maximum potential from food</p>
-            </div>
-
-             </div>
-
-           </div>
-</section>
-          <!-- section3 -->
- <section>'
-        <div class="box6">
-
-           <div class="box7">
-            <h1 class="h4">Promyc Fat</h1>
-            <p class="p8">The Promyc fat consists of a fungi-stabilized emulsion gel where 
-            the fat achieves a behaviour very similar to structured meat fat in both melting ability and taste aspeYou can use the Promyc fat in a wide range of products. It obtains a controlled fat release and can therefore 
-             attain a prolonged mouthfeel in taste and richness – resulting in juicier plant-based products.</p>
-          </div>
-
-      <div class="box8">
-         <img src="assets/image/ice.jpg" height="400" width="700">
-         </div>
-
-       </div>
-  </section>
-<!-- section4 -->
- <section class="the">
-     <h1>The Advantages of Working with Promyc Fat </h1>
-     <p>Produce high-quality protein anytime, anywhere.</p>
-       <div class="box9">
-  
-   <div class="box10">
-       <img src="assets/image/cooking.png" width="50px" height="50px">
-        <h1>Fat-like Properties</h1>Melts like animal fat tissue
-  </div>
-
-  <div class="box10">
-       <img src="assets/image/location.png" width="50px" height="50px">
-       <h1>Locally Sourced </h1>Made from locally sourced ingredients
-  </div>
-
-  <div class="box10">
-    <img src="assets/image/go.png" width="50px" height="50px">
-    <h1>Sustainable</h1>Can replace coconut oil 1:1
-  </div>
-     </div>
-</section>
-<!-- section5 -->
-<section>
-  <div class="box11">
-    <img src="assets/image/meet.jpg"  height="400px"
-            width="670px">
-            <div class="box12">
-               <h1 class="h6">What Can You Make with Promyc Fat?</h1>
-            <p>   Promyc fat can be used in many different products. From burgers and meatballs to achieve 
-             a marbled structure, to emulsified products such as sausages or high moisture extruded meat-like
-             structures. It is also possible to use it in 3D printing, creating marbled whole cut. Basically,
-              all type of animal meat analogues can be achieved.            </p>
-            </div>
-          </div> 
-        </section>
-    <!-- section6 -->
-     <section>
-<div class="box13">
-  <h1>    Promyc® as a Semi-finished Product</h1>
-  <p>Besides a sustainable ingredient, Promyc® also comes in a wide range of delicious 
-    ready-to-cook products. Nuggets, Crispy Burger, Vego Balls, and Schnitzel – all made 
-    from Promyc® with the ability to offer ready-to-cook products to finally – be ready to eat.</p>
-
-
-
-<div class="box14">
-  <div class="also">
-   <div class="step"><img src="assets/image/crisipy burger - cleaned 2.jpg" width="150px" height="150px"></div>
-          <h1>Crispy Burger </h1>
-     <div class="free">true favourite! With its firm texture and its juiciness, the crispy burger is your
-      ultimate vegan and gluten-free option for breaded chicken. Since optimally prepared directly
-     from the freezer, your sustainable comfort food is just minutes away!</div>
-  
-  </div>
-    <div class="also">
-        <div class="step"><img src="assets/image/tuna-alt copy 1.jpg"width="150px" height="150px"></div>
-       <h1>Tôna Flakes</h1>
-      <div class="free"> Tôna flakes have a fishy and fibrous texture, perfect for salads,
-       creamy toppings or simply serve as it is. We strongly recommend trying it out 
-       as a layer in your Smörgåstårta - we have tried it, and it’s delicious!</div>
-    </div>
-     <div class="also">
-        <div class="step"><img src="assets/image/nugget-cleaned 1.jpg"width="150px" height="150px"></div>
-              <h1>Nuggets </h1>
-       <div class="free"> Delicious golden nuggets, coated in crispy gluten free breading and with a chewy bite like
-         that of chicken. Convinced you would pass a blind test? Find out by trying them! </div>
-    </div>
-     </div>    
-    <div class="box15">
-         <div class="also2">
-        <div class="step"><img src="assets/image/veggo alt cropped 1.jpg"  width="150px" height="150px"></div>
-        <h1>Vego Balls</h1>
-        <div class="free">Savoury Promyc® balls, seasoned with allspice and nutmeg to offer you the
-         vegan version of the Swedish “Husmanskost”. Best served with potatoes, cream sauce, and lingonberries.</div>
         </div>
-        <div class="also2">
-         <div class="step"><img src="assets/image/Schnitzel crop 1.jpg"  width="150px" height="150px"></div>
-         <h1>Schnitzel</h1>
-         <div class="free">With a bite and the taste of a classic veal schnitzel, our sustainable
-         Promyc-based option is covered in gluten-free breading and is suitable for vegans. Whether
-          you want to serve it with classic toppings , like capers and lemon, or slice it up Japanese 
-          katsu style is entirely up to you. </div>
+      </section>
+
+      <section class="section advantages" id="advantages" aria-labelledby="advantages-title">
+        <div class="container">
+          <div class="section-heading split reveal">
+            <div>
+              <p class="eyebrow">Built for better business</p>
+              <h2 id="advantages-title">The advantages of working with Promyc</h2>
+            </div>
+            <p>
+              Better performance for producers, better choices for consumers, and a
+              lighter footprint for the planet.
+            </p>
           </div>
-    
+
+          <div class="advantage-grid">
+            <article class="advantage-card reveal">
+              <span class="card-number">01</span>
+              <div class="icon-box icon-mint">
+                <img src="assets/image/step.png" alt="" width="64" height="64" loading="lazy" />
+              </div>
+              <h3>Scale capacity</h3>
+              <p>Produce protein at speed with a fast, compact, and consistent cycle.</p>
+            </article>
+            <article class="advantage-card reveal">
+              <span class="card-number">02</span>
+              <div class="icon-box icon-peach">
+                <img src="assets/image/location.png" alt="" width="64" height="64" loading="lazy" />
+              </div>
+              <h3>Local production</h3>
+              <p>Simple, flexible setups designed for manufacturers in any location.</p>
+            </article>
+            <article class="advantage-card reveal">
+              <span class="card-number">03</span>
+              <div class="icon-box icon-blue">
+                <img src="assets/image/rupees.png" alt="" width="56" height="36" loading="lazy" />
+              </div>
+              <h3>Cost-efficient</h3>
+              <p>An economic option across sourcing, production, and distribution.</p>
+            </article>
+            <article class="advantage-card reveal">
+              <span class="card-number">04</span>
+              <div class="icon-box icon-yellow">
+                <img src="assets/image/leaf.png" alt="" width="64" height="64" loading="lazy" />
+              </div>
+              <h3>Vegan</h3>
+              <p>Safe, nutritious, and suitable for vegan product portfolios.</p>
+            </article>
+            <article class="advantage-card reveal">
+              <span class="card-number">05</span>
+              <div class="icon-box icon-mint">
+                <img src="assets/image/go.png" alt="" width="64" height="64" loading="lazy" />
+              </div>
+              <h3>Sustainable</h3>
+              <p>Significantly reduce land and water use compared with conventional protein.</p>
+            </article>
+            <article class="advantage-card reveal">
+              <span class="card-number">06</span>
+              <div class="icon-box icon-peach">
+                <img src="assets/image/hand.png" alt="" width="64" height="84" loading="lazy" />
+              </div>
+              <h3>Resource-efficient</h3>
+              <p>Turn more of the food system into useful, high-value ingredients.</p>
+            </article>
+          </div>
         </div>
-       </div>
-       </section>
-  <!-- section7 -->
-  <section> 
-<div class="box16">
-  <div class="img2"><img src="assets/image/hand2.png" height="300px" width="500px"></div>
-   <div class="box17">
-    <h1 >Do you want to work with<br>  the future of food?</h1>
-    Are you a restaurant, food producer, or store owner interested in including <br>Promyc® in your assortment? <br><br>
+      </section>
 
-Then you should join our journey towards a more sustainable, innovative and <br>tasty future. <br>  
-   
-  
- <div class="us" ><button class="hand3"> contant us</button> </div>
+      <section class="fat-section" aria-labelledby="fat-title">
+        <div class="fat-bg" aria-hidden="true"></div>
+        <div class="container fat-grid">
+          <div class="fat-card reveal">
+            <p class="eyebrow">Promyc Fat</p>
+            <h2 id="fat-title">The structure and richness of animal fat. Reimagined.</h2>
+            <p>
+              A fungi-stabilized emulsion gel that behaves like structured meat fat
+              in both melting ability and taste. Use it to create a controlled fat
+              release, prolonged mouthfeel, and a richer eating experience.
+            </p>
+            <div class="fat-properties">
+              <span>Fat-like behavior</span>
+              <span>Controlled release</span>
+              <span>Rich mouthfeel</span>
+            </div>
+            <a class="text-link light" href="#contact">
+              Explore fat applications
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" /></svg>
+            </a>
+          </div>
+          <div class="fat-image reveal">
+            <img
+              src="assets/image/ice.jpg"
+              alt="Promyc Fat structured product"
+              width="946"
+              height="527"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </div>
+      </section>
 
-  </div>
-</div>
-  </section>
-</main>
+      <section class="section products" id="products" aria-labelledby="products-title">
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <p class="eyebrow">Ready for the next menu</p>
+            <h2 id="products-title">Promyc as a semi-finished product</h2>
+            <p>
+              A growing portfolio of ready-to-cook concepts made to bring familiar
+              flavors and formats to plant-based dining.
+            </p>
+          </div>
 
-<!-- endfooter -->
-<footer>
-  <div class="black"></div>
-</footer>
+          <div class="product-grid">
+            <article class="product-card product-card-wide reveal">
+              <div class="product-image">
+                <img
+                  src="assets/image/crisipy burger - cleaned 2.jpg"
+                  alt="Crispy burger made with Promyc"
+                  width="344"
+                  height="274"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="product-label">Best seller</span>
+              </div>
+              <div class="product-content">
+                <span class="product-type">Plant-based</span>
+                <h3>Crispy burger</h3>
+                <p>A golden, gluten-free favorite with a firm texture and satisfying crunch.</p>
+              </div>
+            </article>
+            <article class="product-card reveal">
+              <div class="product-image">
+                <img
+                  src="assets/image/tuna-alt copy 1.jpg"
+                  alt="Tôna flakes made with Promyc"
+                  width="342"
+                  height="253"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="product-content">
+                <span class="product-type">Flakes</span>
+                <h3>Tôna flakes</h3>
+                <p>A fibrous, savory texture for salads, creamy toppings, and more.</p>
+              </div>
+            </article>
+            <article class="product-card reveal">
+              <div class="product-image">
+                <img
+                  src="assets/image/nugget-cleaned 1.jpg"
+                  alt="Nuggets made with Promyc"
+                  width="309"
+                  height="243"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="product-content">
+                <span class="product-type">Ready-to-cook</span>
+                <h3>Nuggets</h3>
+                <p>Deliciously golden, gluten-free breading with a satisfying bite.</p>
+              </div>
+            </article>
+            <article class="product-card reveal">
+              <div class="product-image">
+                <img
+                  src="assets/image/veggo alt cropped 1.jpg"
+                  alt="Vego balls made with Promyc"
+                  width="268"
+                  height="238"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="product-content">
+                <span class="product-type">Plant-based</span>
+                <h3>Vego balls</h3>
+                <p>Seasoned to perfection for a timeless, comforting favorite.</p>
+              </div>
+            </article>
+            <article class="product-card product-card-wide reveal">
+              <div class="product-image">
+                <img
+                  src="assets/image/Schnitzel crop 1.jpg"
+                  alt="Schnitzel made with Promyc"
+                  width="392"
+                  height="271"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="product-content">
+                <span class="product-type">Classic remake</span>
+                <h3>Schnitzel</h3>
+                <p>A timeless favorite with crisp gluten-free breading and vegan credentials.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-media" aria-hidden="true"></div>
+        <div class="contact-shade" aria-hidden="true"></div>
+        <div class="container contact-inner">
+          <div class="contact-copy reveal">
+            <p class="eyebrow eyebrow-light">Build the future with us</p>
+            <h2 id="contact-title">Do you want to work with the future of food?</h2>
+            <p>
+              We partner with ambitious restaurants, food producers, and retailers to
+              build a more sustainable and flavorful food system.
+            </p>
+            <a class="button button-primary" href="mailto:hello@promyc.com">
+              Start a conversation
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" /></svg>
+            </a>
+          </div>
+          <div class="contact-note reveal">
+            <span>Let’s create something better.</span>
+            <strong>hello@promyc.com</strong>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div>
+          <a class="brand brand-footer" href="#home">
+            <img src="assets/image/logo.png" alt="Promyc logo" width="103" height="76" />
+            <span>PROMYC<sup>®</sup></span>
+          </a>
+          <p>Better ingredients for a better food system.</p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <h3>Explore</h3>
+            <a href="#about">About</a>
+            <a href="#nutrition">Nutrition</a>
+            <a href="#applications">Applications</a>
+          </div>
+          <div>
+            <h3>Portfolio</h3>
+            <a href="#products">Products</a>
+            <a href="#advantages">Advantages</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© <span id="current-year">2026</span> Promyc. All rights reserved.</p>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
   </body>
 </html>
