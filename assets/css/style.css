@@ -1,0 +1,362 @@
+* {
+  margin: 0%;
+}
+body{
+
+  overflow: hidden;
+}
+.bg-image {
+    background-image: url("assets/images/banner.jpg");
+
+  background-size: cover;
+  height: 630px;
+}
+
+.bg-image::before {
+  content: "";
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.4);
+  inset: 0;
+}
+
+.bg-image header {
+  position: relative;
+  z-index: 1;
+}
+.container {
+  display: flex;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  color: aliceblue;
+  padding-top: 20px;
+}
+.nav ul {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-left: 370px;
+  list-style: none;
+}
+.ulsup {
+  vertical-align: super;
+  font-size: 0.5em;
+}
+.png {
+  margin-left: 150px;
+  position: relative;
+  z-index: 2;
+}
+.levelone {
+  display: flex;
+  align-items: center; /* vertical center in a row */
+  justify-content: center; /* horizontal center in a row */
+  flex-direction: column;
+  line-height: 0.1;
+  padding-right: 350px;
+}
+.boring {
+  color: white;
+  display: flex;
+  align-items: center; /* vertical center in a row */
+  justify-content: center; /* horizontal center in a row */
+  height: 200px;
+  font-weight: 400 px;
+  font-style: normal;
+  fount-size: 65px;
+  letter-spacing: 2px;
+  font-family: "Permanent Marker", cursive;
+  padding-left: 200px;
+  padding-top: 200px;
+  world-spacing: 170px;
+}
+.level {
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+}
+.homeabout {
+  width: auto;
+  background-color: white;
+  height: 300px;
+}
+.h1 {
+  font-size: 40px;
+  font-height: 70px;
+  margin-top: 50px;
+  line-height: 70px;
+  padding-left: 350px;
+}
+.p2 {
+  text-indent: 60px;
+  padding-left: 200px;
+  font-size: 20px;
+  padding-right: 200px;
+  line-height: 30px;
+}
+.egg {
+  width: 1700px;
+  height: 300px;
+  display: flex;
+}
+.p3 {
+  background-color: black;
+  width: 700px;
+  height: 500px;
+  color: white;
+}
+.h2 {
+  padding-left: 200px;
+  margin-top: 150px;
+  font-size: 40px;
+  font-weight: 40px;
+  line-height: 100px;
+}
+.p4 {
+  padding-left: 100px;
+  padding-right: 100px;
+  font-size: 20px;
+  world-spacing: 30px;
+  line-height: 20px;
+  font-style: oblique;
+}
+.high {
+  background-color: rgb(250, 240, 222);
+  width: 1370px;
+  height: 300px;
+  padding-top: 250px;
+}
+.h3 {
+  font-size: 30px;
+  world-spacing: 70px;
+  text-align: center;
+}
+.p5 {
+  world-spacing: 300px;
+  font-size: 20px;
+  letter-spacing: 0.5px;
+  padding-right: 150px;
+  text-indent: 60px;
+  padding-left: 150px;
+}
+.box1 {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 250px;
+  padding-right: 250px;
+  padding-top: 30px;
+}
+.box2 {
+  justify-content: space-between;
+  text-align: center;
+}
+.box1 h1 {
+  font-size: 20px;
+}
+#demo{
+  display:flex;  
+width: 1070px;
+  height: 400px;
+ 
+}
+.food {
+ padding-top:150px;
+padding-right:50px;
+padding-left:50px;
+  text-align: center;
+}
+.p6 {
+  width: 400px;
+  height: 500px;
+}
+.know {
+  background-image: url("assets/image/image1.jpg");
+  width: 1370px;
+  height: 500px;
+  text-align:center;
+} 
+.know h1{
+  padding-top:40px;
+  font-size:30px;
+}
+.know p{
+  padding-top:10px;}
+.box4{
+  display: grid;
+  grid-template-columns: repeat(3,400px);
+  padding-top:5px;
+  padding-right:100px;
+  padding-left:100px;
+  text-align:center;
+  justify-content:space-between;
+}
+.box5{
+  display: grid;
+  grid-template-columns: repeat(3,400px);
+  padding-top:5px;
+  padding-right:100px;
+  padding-left:100px;
+  text-align:center;
+  justify-content:space-between;
+
+}
+.box3 h1{ 
+   font-size: 20px;
+   justify-content:space-between;
+ 
+}
+.box6{
+  display:flex;
+  width: 1360px;
+  height: 400px;
+  background-color:black;
+}
+.box7{
+  color:white;
+  padding-top:200px;
+  text-align:center;
+  world-spacing:20px;
+  padding-left:50px;
+  padding-right:50px;
+}
+.box8{
+}
+.the{
+  background-image: url("assets/image/image2.png");
+  width:1360px;
+  height:500px;
+  text-align:center;
+}
+.the h1{
+  padding-top:100px;
+  text-align:center;}
+.the p{
+   font-size:20px;
+   padding-top:10px;
+}
+.box9{
+   /* display: grid;
+  grid-template-columns: repeat(3,400px); */
+  display:flex;
+   padding-top:110px;
+  padding-right:200px;
+  padding-left:200px;
+  padding-bottom:230px;
+  justify-content:space-between;
+}
+.box10{
+  text-align:center;
+}
+.box11{
+  width:1130px;
+  height:400px;
+  display:flex;
+}
+.box12{
+  text-align:center;
+  padding-top:200px;
+  padding-left:100px;
+  padding-bottom:200px;
+}
+.box12 p{
+  display:flex;
+}
+.box13{
+  width:1350px;
+  height:1100px;
+  background-color:rgba(248, 242, 231, 1);
+
+}
+.box13 h1{
+  text-align:center;
+  padding-top:20px;
+}
+.box13 p{
+  padding-left:150px;
+  padding-top:10px;
+  padding-right:150px;
+  font-size:20px;
+  
+}
+.box14{
+  display:flex;
+   justify-content:space-between;
+   color:black;
+   padding-left:250px;
+   gap:5px;
+   text-align:center; 
+   padding-top:70px;
+   padding-right:250px;
+}
+.also{
+  background-color:white;
+  width:190px;
+  height:300px;
+   justify-content:space-between;
+   padding-left:40px; 
+   border-radius: 30px;
+   padding-right:40px;
+    padding-bottom:100px;
+align-items:center;
+}
+.box15{
+   display:flex;
+    display:flex;
+   justify-content:space-between;
+   color:black;
+   padding-left:400px;
+   gap:5px;
+   text-align:center; 
+   padding-top:50px;
+   padding-right:400px; 
+}
+.also2{
+   background-color:white;
+  width:190px;
+  height:300px;
+   justify-content:space-between;
+   padding-left:40px; 
+   border-radius: 30px;
+   padding-right:40px;
+    padding-bottom:100px;
+align-items:center;
+}
+.free{
+  padding-bottom:10px;
+}
+.box16{
+  background-color:white;
+  width:1350px;
+  height:500px;
+  display:flex;
+}
+.img2{
+  padding-left:200px;
+  padding-top:100px;
+}
+.box17{
+
+}
+.box17 h1{
+   font-family:"Permanent Marker", cursive;
+  padding-top:100px;
+  word-spacing:10px; 
+}
+.us{
+  padding-top:100px;
+}
+.hand3{
+   border-radius: 30px;
+   border-style:solid;
+   padding-left:20px;
+   padding-right:20px;
+   background-color:white;
+}
+.black{
+  width:auto;
+  height:500px;
+  background-color:black;
+}
